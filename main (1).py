@@ -191,7 +191,7 @@ def menu_ordenamiento():
         print("2. Ordenar por inserción")
         print("3. Ordenar por selección")
         print("4. Ordenar por mergesort")
-        print("5. Ordenar con sort() de Python")
+        print("5. Ordenar con la función integrada de Python (sorted)"")
         print("6. Volver al menú principal")
         opcion = input("Seleccione una opción: ")
 
