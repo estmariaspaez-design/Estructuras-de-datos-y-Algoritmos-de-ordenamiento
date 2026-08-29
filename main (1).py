@@ -222,8 +222,8 @@ def menu_ordenamiento():
 def menu_principal():
     while True:
         print("\n===== MENÚ PRINCIPAL =====")
-        print("1. Operaciones con matrices (3.1)")
-        print("2. Algoritmos de ordenamiento (3.2)")
+        print("1. Operaciones con matrices ")
+        print("2. Algoritmos de ordenamiento ")
         print("3. Salir")
         opcion = input("Seleccione una opción: ")
 
