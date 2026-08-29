@@ -128,7 +128,7 @@ def imprimir_vector(v):
 
 def menu_matrices():
     while True:
-        print("\n--- Submenú: Operaciones con matrices (3.1) ---")
+        print("\n--- Submenú: Operaciones con matrices ---")
         print("1. Suma de matrices")
         print("2. Producto de matrices")
         print("3. Inversa de una matriz")
@@ -186,7 +186,7 @@ def menu_ordenamiento():
     print(f"Lista generada: {datos}")
 
     while True:
-        print("\n--- Submenú: Algoritmos de ordenamiento (3.2) ---")
+        print("\n--- Submenú: Algoritmos de ordenamiento ---")
         print("1. Ordenar por burbuja")
         print("2. Ordenar por inserción")
         print("3. Ordenar por selección")
